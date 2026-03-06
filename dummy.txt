@@ -1,2 +1,6 @@
 dummy branch
+<<<<<<< HEAD
 dummy changed to create confict
+=======
+a different change was made
+>>>>>>> dummy
